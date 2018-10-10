@@ -110,7 +110,7 @@ vino_server_CPPFLAGS = \
 	$(LIBGCRYPT_CFLAGS) \
 	$(WARN_CFLAGS) \
 	$(DISABLE_DEPRECATED) \
-	-DVINO_LOCALEDIR=\""$(prefix)/$(DATADIRNAME)/locale"\" \
+	-DVINO_LOCALEDIR=\""$(localedir)"\" \
 	-DVINO_ICONDIR=\""$(datadir)/pixmaps\"" \
 	-DVINO_CLIENTDIR=\""$(pkgdatadir)"\" \
 	-DVINO_UIDIR=\""$(pkgdatadir)"\"
