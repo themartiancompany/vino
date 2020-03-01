@@ -145,7 +145,7 @@ msgstr "གློག་རིག་ '%s' ལག་ལེན་འཐབ་མི
 
 #: ../server/vino-prompt.glade.h:1
 msgid "<big><b>Another user is trying to view your desktop.</b></big>"
-msgstr "<big><b> ལག་ལེན་པ་གཞན་ཅིག་གིས་ ཁྱོད་ཀྱི་ཌེཀསི་ཊོཔ་ བལྟ་ནིའི་འབད་རྩོལ་བསྐྱེད་དོ་</b></big་>"
+msgstr "<big><b> ལག་ལེན་པ་གཞན་ཅིག་གིས་ ཁྱོད་ཀྱི་ཌེཀསི་ཊོཔ་ བལྟ་ནིའི་འབད་རྩོལ་བསྐྱེད་དོ་</b></big>"
 
 #: ../server/vino-prompt.glade.h:2
 msgid "A user on another computer is trying to remotely view or control your desktop."
